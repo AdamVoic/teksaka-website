@@ -1,6 +1,0 @@
-{
-  "name": "TEKSAKA – Autoservisas Kaune",
-  "description": "Automobilių diagnostika, remontas ir techninė priežiūra Kaune, Partizanų g. 27. Visų markių automobiliai, ypatinga patirtis dirbant su švediškais automobiliais.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
